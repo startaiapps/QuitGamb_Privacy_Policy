@@ -1,7 +1,7 @@
 
 **Privacy Policy**
 
-StartAi Apps built the **QuitGamb** app as a **free** application. This SERVICE is provided by StartAi Apps at no cost and is intended for use **as is**.
+Sentix Apps built the **QuitGamb** app as a **free** application. This SERVICE is provided by Sentix Apps at no cost and is intended for use **as is**.
 
 ---
 
